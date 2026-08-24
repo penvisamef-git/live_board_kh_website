@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.c4965a83.css",
+    "main.js": "/static/js/main.94470050.js",
+    "static/js/206.9a568158.chunk.js": "/static/js/206.9a568158.chunk.js",
+    "static/media/logo_white_stroke.png": "/static/media/logo_white_stroke.720bf3926ddb261a3733.png",
+    "static/media/logo.svg": "/static/media/logo.1c0489bad3e5659716db4c7d1f30c034.svg",
+    "index.html": "/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.c4965a83.css",
+    "static/js/main.94470050.js"
+  ]
+}
